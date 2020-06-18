@@ -1,1 +1,2 @@
-Welcome to the Equipo_10 wiki!
+
+Nuestro proyecto se enfocara en paneles solares
